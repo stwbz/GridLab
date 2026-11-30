@@ -1,11 +1,11 @@
-# Notes — news-image-20261129 (v3 revisi recheck final, BELUM submit)
+# Notes — news-image-20261129 (v5, 2 label kartu 2)
 
 Bounty: Sum up 29 November's world news in one image
 Slug: news-image-20261129
 Deadline: 1 Des 2026 07:00 WIB. Reward: $100, 50 tempat.
-Status: gambar v3 (revisi 2 point recheck final) jadi + render
-terverifikasi 2x identik. BELUM di-submit — menunggu review tim
-di grup Telegram dan keputusan CEO.
+Status: gambar v5 (revisi 2 label kartu 2) jadi + render
+terverifikasi 2x identik. v4 sudah submit 30 Nov 11:07 WIB; v5
+menunggu recheck cepat tim sebelum resubmit.
 
 ## Revisi v3 (30 Nov 10:38 WIB, perintah CEO msg 529)
 
@@ -184,3 +184,22 @@ Tidak ada point TIDAK BISA — semua 15 point terimplementasi.
 
 Folder yang disarankan: reviews/news-image-20261129/20261129-spain-turns-right/
 Isi push: entry.png + notes.md ini. Tidak ada secret apa pun di file ini.
+
+## Revisi v5 (30 Nov 16:12 WIB, perintah CEO di chat bounty: Gas v5)
+
+Perintah Pandu msg 549 (grup, 11:09 WIB): samakan framing kartu 2 ke
+total musim di headline, body, pill, DAN strip. v4 sudah membetulkan
+headline/body/WHY/deck; v5 membetulkan 2 label yang tersisa:
+1. Pill scene kartu 2: "34 DEAD" jadi "SEASON TOLL 34" (rect pill
+   dilebarkan 90 -> 112px supaya teks muat utuh, tidak terpotong).
+2. Numbers strip: label "FLOOD DEAD" jadi "SEASON TOLL" (angka 34 tetap).
+- 34 = total musim Ecuador sejak akhir Agustus (AP: "at least 34 people
+  in Ecuador since late August"; SNGR 27 Nov: 34 sejak red alert 29 Agt).
+  Peru: belum ada korban tewas, cuma 2.000 keluarga terdampak di Piura.
+- Render 2x dengan shot.py: sha256 PNG IDENTIK:
+  8743743550f903c33da2a116d624a3bfb9048c5f3743108f1b9c6615e30bc871
+- entry.png 1024x1024, 873.454 byte (≤ 1 MiB).
+- Cek visual 1024px: pill "SEASON TOLL 34" muat penuh di scene kartu 2,
+  strip "34 / SEASON TOLL" kebaca, sisanya sama seperti v4, slack bawah
+  11px, footer + DATE CHECK utuh. Cek 300px: masthead + strip + headline
+  3 lead kebaca.
