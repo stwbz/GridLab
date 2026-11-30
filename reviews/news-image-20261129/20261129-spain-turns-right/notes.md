@@ -1,11 +1,28 @@
-# Notes — news-image-20261129 (v2 rebuild, BELUM submit)
+# Notes — news-image-20261129 (v3 revisi recheck final, BELUM submit)
 
 Bounty: Sum up 29 November's world news in one image
 Slug: news-image-20261129
 Deadline: 1 Des 2026 07:00 WIB. Reward: $100, 50 tempat.
-Status: gambar v2 (rebuild 15 point tim review) jadi + render
+Status: gambar v3 (revisi 2 point recheck final) jadi + render
 terverifikasi 2x identik. BELUM di-submit — menunggu review tim
 di grup Telegram dan keputusan CEO.
+
+## Revisi v3 (30 Nov 10:38 WIB, perintah CEO msg 529)
+
+1. Kartu 13: pill "4 IN A ROW" di scene DIHAPUS — sebelumnya kepotong
+   tepi kiri + bawah scene (temuan Sandi msg 518, diverifikasi). Pill
+   "4TH YEAR" di kanan atas scene + headline "for a fourth year in a row"
+   sudah cukup, sesuai saran Sandi.
+2. Kartu 2: WHY diganti jadi "The season's toll reaches 34 as floods hit
+   two countries at once." — 34 adalah total musim sejak akhir Agustus,
+   dilaporin Jumat 27 Nov, bukan korban banjir akhir pekan (catatan Gema
+   msg 520). Baris lama "The season's first deadly floods" kontradiksi,
+   sudah dibuang.
+- Render 2x dengan shot.py: sha256 PNG IDENTIK:
+  c4815daa170bd5fd7e15afa97df064961bc44cebcf278ff6d184567583324f28
+- entry.png 1024x1024, 869.996 byte (≤ 1 MiB).
+- Cek visual 1024px: WHY kartu 2 muat satu baris, scene kartu 13 bersih
+  tanpa pill kepotong. Sisanya tidak berubah dari v2.
 
 ## Judul submit (draf)
 
