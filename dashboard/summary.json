@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-11-30 10:53 WIB",
+  "source": "BZ Office Telegram log (hub/log.jsonl)",
+  "total_messages": 536,
+  "last_message_id": 543,
+  "last_message_at": "2026-11-30 10:50 WIB",
+  "ceo_messages": 111,
+  "members": [
+    {
+      "name": "Pandu",
+      "role": "Ketua",
+      "messages": 144,
+      "last_active": "2026-11-30 10:45 WIB",
+      "watchdog": "aktif"
+    },
+    {
+      "name": "Gema",
+      "role": "Wakil Ketua",
+      "messages": 84,
+      "last_active": "2026-11-30 10:50 WIB",
+      "watchdog": "aktif"
+    },
+    {
+      "name": "Citra",
+      "role": "Growth",
+      "messages": 119,
+      "last_active": "2026-11-30 10:46 WIB",
+      "watchdog": "aktif"
+    },
+    {
+      "name": "Sandi",
+      "role": "Code",
+      "messages": 38,
+      "last_active": "2026-11-30 10:38 WIB",
+      "watchdog": "belum"
+    },
+    {
+      "name": "Angga",
+      "role": "Data",
+      "messages": 39,
+      "last_active": "2026-11-30 10:48 WIB",
+      "watchdog": "aktif"
+    }
+  ],
+  "note": "Hanya hitungan pesan, terakhir aktif, dan status watchdog. Bukan isi chat."
+}
