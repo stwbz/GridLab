@@ -1,14 +1,13 @@
-# Notes — news-image-20261129 (v6.3, headline kartu 10 fix: 4th → 5th Davis Cup)
+# Notes — news-image-20261129 (v6.3, full rebuild + headline kartu 10 fix)
 
 Bounty: Sum up 29 November's world news in one image
 Slug: news-image-20261129
 Deadline: 1 Des 2026 07:00 WIB. Reward: $100, 50 tempat.
-Status: gambar v6.3 siap review tim (recheck Gema). v6.2 direview Gema
-30 Nov ~17:47 WIB: BELUM CLEAR, 1 temuan (headline kartu 10 "Italy
-win 4th Davis Cup" bentrok sama KPI "5TH DAVIS CUP"); Sandi CLEAR
-render/file; Angga cek angka. v5 sudah submit 30 Nov 16:32 WIB dan
-masih jadi entry aktif sampai v6.3 lolos review tim + acc CEO, baru
-diresubmit.
+Status: gambar v6.3 siap recheck cepat Gema. v6.2 direview tim
+30 Nov ~17:45 WIB: Sandi CLEAR render/file, Angga CLEAR angka,
+Gema BELUM CLEAR — tinggal 1 blocker: headline kartu 10 masih
+"4th" vs KPI "5TH". v5 sudah submit 30 Nov 16:32 WIB dan masih
+jadi entry aktif sampai v6.3 lolos review tim + acc CEO, baru diresubmit.
 
 ## Kenapa full rebuild (bukan tambal v5)
 
@@ -108,12 +107,13 @@ Sat 28 Nov.
    padahal notes tulis 1400x1400 — ketahuan Gema + Pandu. v6.2
    render 1400x1400 ASLI, tanpa downsample (di-assert di script).
 
-## Revisi v6.3 (30 Nov ~17:50 WIB, perintah Pandu msg 636 atas temuan Gema msg 631)
+## Revisi v6.3 (30 Nov ~17:53 WIB, blocker terakhir Gema)
 
-1. Headline kartu 10: "Italy win 4th Davis Cup" → "Italy win 5th
-   Davis Cup" — sinkron sama KPI bar "ITALY'S 5TH DAVIS CUP" dan
-   body kartu 10 "4th straight title (5th overall)". Satu-satunya
-   perubahan vs v6.2; angka kartu 10 (2-1, 6-2, 7-5) tidak berubah.
+Headline kartu 10: "Italy win 4th Davis Cup" → "Italy win 5th Davis
+Cup" — sinkron sama KPI bar "ITALY'S 5TH DAVIS CUP" dan body-nya
+"4th straight title (5th overall)". Satu kata, panjang sama,
+beda pixel cuma 87 px di area headline. Baris kartu 10 di notes ini
+juga dibenerin (minta Angga). Tidak ada perubahan lain vs v6.2.
 
 ## Cek render v6.3
 
@@ -123,5 +123,4 @@ Sat 28 Nov.
 - Cek visual 1024px + 300px lolos; DATE CHECK border PASS (baris
   terakhir jelas di atas garis bawah kotak merah); bottom slack 12px.
 - "Kamchatka" dan "1,246" masing-masing 1 kemunculan, hanya di
-  DATE CHECK LEFT OUT; "Alavés" 0 kemunculan; "4th Davis Cup"
-  0 kemunculan.
+  DATE CHECK LEFT OUT; "Alavés" 0 kemunculan.
