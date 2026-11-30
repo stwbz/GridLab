@@ -1,11 +1,12 @@
-# Notes — news-image-20261129 (v6.1, full rebuild + 2 ALSO fix)
+# Notes — news-image-20261129 (v6.2, full rebuild + KPI/WHY/board fix + 1400px)
 
 Bounty: Sum up 29 November's world news in one image
 Slug: news-image-20261129
 Deadline: 1 Des 2026 07:00 WIB. Reward: $100, 50 tempat.
-Status: gambar v6.1 (full rebuild) siap review tim. v5 sudah submit
-30 Nov 16:32 WIB dan masih jadi entry aktif sampai v6.1 lolos review
-tim + acc CEO, baru diresubmit.
+Status: gambar v6.2 siap review tim (recheck Gema). v6.1 direview Gema
+30 Nov ~17:30 WIB: BELUM CLEAR, 2 blocker (judul Floods, KPI Davis
+Cup) + 2 catatan kecil. v5 sudah submit 30 Nov 16:32 WIB dan masih
+jadi entry aktif sampai v6.2 lolos review tim + acc CEO, baru diresubmit.
 
 ## Kenapa full rebuild (bukan tambal v5)
 
@@ -32,9 +33,11 @@ Dua bocor tanggal di daftar ALSO v6.0, diverifikasi BENAR lalu diganti:
 - Pills: Europe 16, Asia 5 (total tetap 46). DATE CHECK LEFT OUT
   jadi 10 item (+ Kamchatka + klaim 1.246, dua-duanya Sab 28 Nov).
 
-## Judul submit (draf)
+## Judul submit (draf, diubah atas temuan Gema)
 
-"Spain Turns Right on a Sunday of Floods and Drones"
+"Spain Turns Right on a Sunday of Storms and Drones" — kata "Floods"
+di judul lama tidak ada pasangannya di gambar (banjir di LEFT OUT).
+"Storms" = kartu 7 badai AS, "Drones" = kartu 3 Ukraina.
 
 ## Isi — 46 cerita (12 kartu bergambar + 34 ALSO)
 
@@ -88,11 +91,26 @@ Macy's 100th parade — Sat 28 Nov (moved from Thu 26 Nov);
 Kamchatka M6.7 quake — Sat 28 Nov; Russia's 1,246-drone claim —
 Sat 28 Nov.
 
-## Cek render v6.1
+## Revisi v6.2 (30 Nov ~17:38 WIB, temuan Gema + juri)
+
+1. KPI bar: "ITALY'S 4TH DAVIS CUP" → "ITALY'S 5TH DAVIS CUP"
+   (angka besar "2–1" tetap) — sinkron sama kartu 10 "4th straight
+   title (5th overall)".
+2. WHY kartu 1: "Far-right Vox poised to enter national government
+   for first time since Franco" — Vox baru menang, pemerintahannya
+   belum terbentuk.
+3. Board kartu 7: "BA 249 NEW YORK" → "BA 117 NEW YORK" — BA117
+   itu London–New York (FlightAware BAW117 LHR–JFK); BA249 itu
+   London–Rio, rute salah.
+4. DIMENSI: v6.0/v6.1 ternyata 1024x1024 (pipeline downsample PIL),
+   padahal notes tulis 1400x1400 — ketahuan Gema + Pandu. v6.2
+   render 1400x1400 ASLI, tanpa downsample (di-assert di script).
+
+## Cek render v6.2
 
 - Render 2x dengan Playwright + Firefox: sha256 PNG IDENTIK:
-  3ee8097c84dd8127c2c695cfca42912e3d7939471f5dd6b768a8c4389811b6e9
-- entry.png 1400x1400, 926.196 byte (≤ 1 MiB).
+  7d56b5326054b476002a62363099eeb6e9be3bbd3d343cca4bfd06bc02f1f59a
+- entry.png 1400x1400 (dicek PIL), 598.478 byte (≤ 1 MiB).
 - Cek visual 1024px + 300px lolos; DATE CHECK border PASS (baris
   terakhir jelas di atas garis bawah kotak merah); bottom slack 12px.
 - "Kamchatka" dan "1,246" masing-masing 1 kemunculan, hanya di
