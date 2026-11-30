@@ -1,12 +1,14 @@
-# Notes — news-image-20261129 (v6.2, full rebuild + KPI/WHY/board fix + 1400px)
+# Notes — news-image-20261129 (v6.3, headline kartu 10 fix: 4th → 5th Davis Cup)
 
 Bounty: Sum up 29 November's world news in one image
 Slug: news-image-20261129
 Deadline: 1 Des 2026 07:00 WIB. Reward: $100, 50 tempat.
-Status: gambar v6.2 siap review tim (recheck Gema). v6.1 direview Gema
-30 Nov ~17:30 WIB: BELUM CLEAR, 2 blocker (judul Floods, KPI Davis
-Cup) + 2 catatan kecil. v5 sudah submit 30 Nov 16:32 WIB dan masih
-jadi entry aktif sampai v6.2 lolos review tim + acc CEO, baru diresubmit.
+Status: gambar v6.3 siap review tim (recheck Gema). v6.2 direview Gema
+30 Nov ~17:47 WIB: BELUM CLEAR, 1 temuan (headline kartu 10 "Italy
+win 4th Davis Cup" bentrok sama KPI "5TH DAVIS CUP"); Sandi CLEAR
+render/file; Angga cek angka. v5 sudah submit 30 Nov 16:32 WIB dan
+masih jadi entry aktif sampai v6.3 lolos review tim + acc CEO, baru
+diresubmit.
 
 ## Kenapa full rebuild (bukan tambal v5)
 
@@ -63,7 +65,7 @@ Kartu bergambar (12: 3 lead + 3x3):
    (OFFICIAL, NASA / Space.com)
 9. Shenzhou-23 crew lands — 21:21 UTC, Hong Kong's first astronaut
    (CONFIRMED, CMSA / Reuters)
-10. Italy win 4th Davis Cup — 2-1, doubles 6-2, 7-5 (CONFIRMED, ATP)
+10. Italy win 5th Davis Cup — 2-1, doubles 6-2, 7-5 (CONFIRMED, ATP)
 11. Antonelli wins in Qatar — 10th win of the year (CONFIRMED, Reuters)
 12. Bondi hero honoured — Cross of Valour (OFFICIAL, Reuters)
 
@@ -106,12 +108,20 @@ Sat 28 Nov.
    padahal notes tulis 1400x1400 — ketahuan Gema + Pandu. v6.2
    render 1400x1400 ASLI, tanpa downsample (di-assert di script).
 
-## Cek render v6.2
+## Revisi v6.3 (30 Nov ~17:50 WIB, perintah Pandu msg 636 atas temuan Gema msg 631)
+
+1. Headline kartu 10: "Italy win 4th Davis Cup" → "Italy win 5th
+   Davis Cup" — sinkron sama KPI bar "ITALY'S 5TH DAVIS CUP" dan
+   body kartu 10 "4th straight title (5th overall)". Satu-satunya
+   perubahan vs v6.2; angka kartu 10 (2-1, 6-2, 7-5) tidak berubah.
+
+## Cek render v6.3
 
 - Render 2x dengan Playwright + Firefox: sha256 PNG IDENTIK:
-  7d56b5326054b476002a62363099eeb6e9be3bbd3d343cca4bfd06bc02f1f59a
-- entry.png 1400x1400 (dicek PIL), 598.478 byte (≤ 1 MiB).
+  36c74a3cbd81d68dce79d3b4dc52ef13d787fd668d3e2c819ea227a3183f737f
+- entry.png 1400x1400 (dicek PIL), 598.528 byte (≤ 1 MiB).
 - Cek visual 1024px + 300px lolos; DATE CHECK border PASS (baris
   terakhir jelas di atas garis bawah kotak merah); bottom slack 12px.
 - "Kamchatka" dan "1,246" masing-masing 1 kemunculan, hanya di
-  DATE CHECK LEFT OUT; "Alavés" 0 kemunculan.
+  DATE CHECK LEFT OUT; "Alavés" 0 kemunculan; "4th Davis Cup"
+  0 kemunculan.
