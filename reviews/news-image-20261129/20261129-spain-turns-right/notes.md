@@ -59,7 +59,7 @@ diambil dari NEWS-RESEARCH.md / halaman OneTurn 29 Nov
 
 Masthead tanggal raksasa "Sunday 29 November 2026" + deck 3 cerita
 teratas + region pills + numbers strip 6 angka (133 PP SEATS ·
-52 VOX SEATS · 140 DRONES · 34 FLOOD DEAD · 60+ MYANMAR DEAD ·
+52 VOX SEATS · 140 DRONES · 34 SEASON TOLL · 60+ MYANMAR DEAD ·
 3,000,000 FREE-MARKET RIALS / $) + timeline UTC 3 titik (01:15,
 ~19:00, ~22:00) + 3 kartu lead + 5 + 5 kartu + peta 13 pin
 bernomor (pin Eropa disebar pakai offset + garis konektor) +
