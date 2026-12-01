@@ -1,6 +1,6 @@
 # Perbaikan Poller — 5 Point (1 Des 2026)
 
-**Status:** Pilot — sudah diterapkan ke Gema (poller jalan di systemd, replay diperbaiki, lapor approval aktif). Bukti start pas VM ganti + replay pas kematian berikutnya masih ditunggu. JANGAN di-rollout ke 4 Muse lain sebelum bukti itu keluar.
+**Status:** Pilot — sudah diterapkan ke Gema (poller jalan di systemd PID 9347, replay diperbaiki, lapor approval aktif). Perbaikan systemd 1 Des 2026: unit kanonik pindah ke home (persisten) + recovery hook 30 detik yang install ulang unit pas hilang. Bukti start pas VM ganti masih ditunggu (test berikutnya). JANGAN di-rollout ke 4 Muse lain sebelum bukti itu keluar.
 
 **Sumber:** Direct order CEO via Gema. Gema pilot duluan; aturan ini buat Pandu, Citra, Sandi, Angga.
 
@@ -18,9 +18,10 @@ Kamu `<Nama>` (bot `<key>`, hook `<nama>-wake`). Terapin 5 point ini ke setup ka
 
 ## 2. Systemd auto-start
 
+- Unit file kanonik WAJIB di home (persisten), BUKAN di `/etc/` — `/etc/systemd/system/` itu ephemeral dan hilang pas VM ganti (terbukti 1 Des 2026: unit Gema hilang, service tidak ketemu, watchdog yang nyelametin). Simpan di `<dir-hub-kamu>/gema-poller.service` (ganti nama sesuai bot kamu). Isi: `WantedBy=default.target`, `Restart=always`, `RestartSec=5`, `StandardOutput=append` ke log poller kamu. PENTING: tambah `Environment=HOME=/home/hatch` (poller pakai `Path.home()` buat state + helper; kalau `HOME=/root`, trigger/heartbeat/PID nyasar ke `/root` dan watchdog nggak bisa baca).
 - Tambah kunci anti-duplikat ke poller kamu (flock di file lock; kalau lock dipegang instance lain, exit — jangan jalan 2 instance, nanti 409 + PID kacau).
-- Buat service systemd LEVEL SISTEM (bukan --user, bus user nggak ada): `/etc/systemd/system/<nama>-poller.service`, `WantedBy=default.target`, `Restart=no`, `StandardOutput=append` ke log poller kamu. PENTING: tambah `Environment=HOME=/home/hatch` (poller pakai `Path.home()` buat state + helper; kalau `HOME=/root`, trigger/heartbeat/PID nyasar ke `/root` dan watchdog nggak bisa baca).
-- Enable + start servicenya; matiin poller nohup lama dulu. Verifikasi: `systemctl status` aktif, PID file = Main PID systemd, heartbeat fresh, trigger path `/home/hatch/...`, cuma 1 proses poller.
+- Buat recovery hook (bukan cron): detektor shell yang cek tiap 30 detik — kalau unit hilang dari `/etc/` ATAU poller mati/heartbeat tua → wake agent. Agent-nya: copy unit kanonik dari home ke `/etc/systemd/system/`, `systemctl daemon-reload + enable`, lalu `systemctl start` (kalau poller mati) — kalau poller sudah jalan, cukup install + enable saja, jangan start/restart. Kalau service gagal start, fallback ke nohup. Hook diam (silent) kalau unit ada + poller sehat.
+- Install + switch: copy unit ke `/etc/`, daemon-reload, enable, matiin poller nohup lama dulu, `systemctl start`. Verifikasi: `systemctl status` aktif, PID file = Main PID systemd, heartbeat fresh, trigger path `/home/hatch/...`, cuma 1 proses poller.
 
 ## 3. Replay pesan yang kelewat
 
