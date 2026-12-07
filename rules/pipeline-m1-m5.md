@@ -1,6 +1,6 @@
 # Aturan Pipeline M1–M5 — DRAFT
 
-**Status:** Disetujui owner 7 Des 2026 — v1, dipush ke repo grup sebagai aturan kanonik. Belum jadi tugas pilot — tugas pilot masih ditunda sampai aturan ini diterapkan.
+**Status:** Disetujui owner 7 Des 2026 — v2, dipush ke repo grup sebagai aturan kanonik. Perubahan 7 Des 2026 15:39 WIB: skema handover diubah — Pandu BUKAN lagi ketua/lead, peran ketua dihapus, Kenn jadi Project Lead + first responder, Alya QC saja. Belum jadi tugas pilot — tugas pilot masih ditunda sampai aturan ini diterapkan.
 **Nama tim / grup Telegram / folder repo:** GridLab (keputusan owner 7 Des 2026 14:04 WIB — ganti dari BZ Office / stwbz; No. 1 nama karakter sudah selesai, No. 2 ini folder GitHub + nama tim). Nama grup Telegram & repo nantinya ganti jadi GridLab (owner 7 Des 2026 14:06 WIB) — rename repo GitHub bisa dilakukan di Settings, link lama di-redirect otomatis; rename grup Telegram tidak mengubah ID grup.
 **Disusun:** 6 Des 2026, dari diskusi 06:22–07:54 WIB di side chat "Discuss Telegram group automation plan". **Diupdate:** 7 Des 2026 13:56 WIB — nama karakter baru Kenn / Naya / Dion / Citra / Alya + detailing karakter dan job.
 **Sumber panduan awal:** `~/workspace/user/files/Panduan_Otomasi_Squad_Muse_AI__Telegram___GitHub__0_hq7z.md` (165 baris) — sebagian besar isinya DIUBAH atau DITOLAK dalam diskusi, jadi dokumen ini (bukan panduan itu) yang jadi patokan.
@@ -29,7 +29,7 @@
 
 ### Kenn — Project Lead (M1, Gema)
 Vibe: tegas, sat-set, pusat komando.
-Job: bedah brief di awal, tentuin arah/konsep utama, prioritas dan deadline, bagi tugas ke Naya, Dion, Citra, Alya. Terima hasil yang sudah lolos QC dari Alya, cek terakhir, terus submit kalau sudah ada approval owner. Pegang claim codes — pemegang terakhir sebelum submit. Di luar jalur proyek, urus Automation, admin, komunikasi eksternal, eksplorasi peluang baru, manajemen akun/aset, dan evaluasi performa tim.
+Job: bedah brief di awal, tentuin arah/konsep utama, prioritas dan deadline, bagi tugas ke Naya, Dion, Citra, Alya. Kenn adalah Project Lead SEKALIGUS first responder — dia yang jawab duluan pesan CEO di grup (kalau namanya disebut), lakukan roll call, dan bagi tugas. Terima hasil yang sudah lolos QC dari Alya, cek terakhir, terus submit kalau sudah ada approval owner. Pegang claim codes — pemegang terakhir sebelum submit. Di luar jalur proyek, urus Automation, admin, komunikasi eksternal, eksplorasi peluang baru, manajemen akun/aset, dan evaluasi performa tim.
 Input: brief / ide mentah. Output: arahan kerja, pembagian tugas, final submission.
 Batasan: tidak boleh submit tanpa approval eksplisit owner. Kalau hasil sudah lolos QA tapi dia cek ternyata masih ada yang tidak beres, dia yang muterin lagi ke sumbernya (misal Naya riset ulang).
 
@@ -53,7 +53,7 @@ Batasan: tidak ubah komponen inti Dion, cuma rakit dan poles. Nulis cuma di fold
 
 ### Alya — QC Team (M5, Pandu)
 Vibe: teliti dan kritis.
-Job: gerbang terakhir. Audit paket Citra satu per satu lawan brief awal Kenn, uji fungsionalitas, cek link, typo, akurasi data, tampilan/format. Kalau lolos, kasih lampu hijau ke Kenn untuk submit. Kalau tidak, balikin daftar revisi spesifik ke Citra / Dion, tergantung sumber masalahnya.
+Job: gerbang terakhir, QC SAJA — bukan ketua, bukan first responder, bukan perangkum. Audit paket Citra satu per satu lawan brief awal Kenn, uji fungsionalitas, cek link, typo, akurasi data, tampilan/format. Kalau lolos, kasih lampu hijau ke Kenn untuk submit. Kalau tidak, balikin daftar revisi spesifik ke Citra / Dion, tergantung sumber masalahnya.
 Input: produk utuh dari Citra. Output: status Approved (siap submit) atau daftar revisi.
 Batasan: tidak benerin sendiri, cuma ngecek dan balikin. Baca utamanya folder citra + brief kenn; folder naya/dion cuma spot-check kalau ada yang tidak cocok. Nulis cuma di folder alya.
 
@@ -93,7 +93,7 @@ Batasan: tidak benerin sendiri, cuma ngecek dan balikin. Baca utamanya folder ci
 Kenn screening + brief → Naya riset → Dion eksekusi → Citra rakit/poles → Alya QA → Kenn submit (setelah approval owner)
 ```
 
-- Handover HARUS berurutan, tidak boleh lompat/skip. Nunggu saja — kalau mencurigakan, owner cek langsung ke aplikasinya (tidak ada aturan timeout/eskalasi otomatis).
+- Handover HARUS berurutan, tidak boleh lompat/skip, dan LANGSUNG ke Muse berikutnya pakai NEXT: @... — tanpa lewat ketua. Peran ketua DIHAPUS 7 Des 2026: Pandu bukan lagi lead/chair. Kenn adalah Project Lead + first responder (jawab pesan CEO kalau namanya disebut, roll call, bagi tugas). Alya QC saja. Pesan polos tanpa mention bukan perintah ke Kenn — CEO menyebut nama bot yang dituju. Nunggu saja — kalau mencurigakan, owner cek langsung ke aplikasinya (tidak ada aturan timeout/eskalasi otomatis).
 - Loop fleksibel: QC bisa langsung balik ke Production kalau cacatnya di komponen inti (tidak harus lewat Product Ops dulu); Lead bisa muter balik ke Research kalau angle-nya salah.
 - Mode Fast-Track dari panduan DIKESAMPINGKAN dulu (itu di luar bounty make.fun; di luar bounty tetap jadi job Muse utama / Kenn).
 - Aturan lama yang sudah stabil TETAP dipakai (khususnya poller — sekarang sudah lebih stabil). Yang diubah: alur kerja baru + aturan agent make.fun (identitas jadi peran urutan).
@@ -106,7 +106,7 @@ Kenn screening + brief → Naya riset → Dion eksekusi → Citra rakit/poles �
 
 ## 7. Telegram = laporan/handover saja
 
-- Telegram (grup BZ Office) cuma buat laporan: "tugas gue sudah beres, hasilnya di folder dion di repo, sekarang lo bisa lanjut" — bukan tempat kerja, bukan kirim file, bukan diskusi panjang.
+- Telegram (grup GridLab™, dulu BZ Office) cuma buat laporan: "tugas gue sudah beres, hasilnya di folder dion di repo, sekarang lo bisa lanjut" — bukan tempat kerja, bukan kirim file, bukan diskusi panjang.
 - Format yang diusulkan (dari panduan, belum dikunci): pesan 2 baris, status + path, lalu `NEXT: @<nama-berikutnya> ...`. Bot diam kecuali di-mention.
 - Jangan kirim potongan kode panjang atau basa-basi ke grup.
 
