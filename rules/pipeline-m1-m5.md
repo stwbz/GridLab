@@ -1,7 +1,7 @@
 # Aturan Pipeline M1–M5 — DRAFT
 
 **Status:** Disetujui owner 7 Des 2026 — v2, dipush ke repo grup sebagai aturan kanonik. Perubahan 7 Des 2026 15:39 WIB: skema handover diubah — Pandu BUKAN lagi ketua/lead, peran ketua dihapus, Kenn jadi Project Lead + first responder, Alya QC saja. Bot Alya @alya_tgbot (id Telegram 9069737367, 'Alya • QC') sudah migrasi 7 Des 2026 15:41 WIB, tes absen lolos. Belum jadi tugas pilot — tugas pilot masih ditunda sampai aturan ini diterapkan.
-**Nama tim / grup Telegram / folder repo:** GridLab (keputusan owner 7 Des 2026 14:04 WIB — ganti dari BZ Office / stwbz; No. 1 nama karakter sudah selesai, No. 2 ini folder GitHub + nama tim). Nama grup Telegram & repo nantinya ganti jadi GridLab (owner 7 Des 2026 14:06 WIB) — rename repo GitHub bisa dilakukan di Settings, link lama di-redirect otomatis; rename grup Telegram tidak mengubah ID grup.
+**Nama tim / grup Telegram / folder repo:** GridLab (keputusan owner 7 Des 2026 14:04 WIB — ganti dari BZ Office / stwbz; No. 1 nama karakter sudah selesai, No. 2 ini folder GitHub + nama tim). Nama grup Telegram & repo sudah ganti jadi GridLab (owner 7 Des 2026 14:06 WIB; rename repo dieksekusi 8 Des 2026 23:43 WIB, link lama di-redirect otomatis; rename grup Telegram tidak mengubah ID grup).
 **Disusun:** 6 Des 2026, dari diskusi 06:22–07:54 WIB di side chat "Discuss Telegram group automation plan". **Diupdate:** 7 Des 2026 13:56 WIB — nama karakter baru Kenn / Naya / Dion / Citra / Alya + detailing karakter dan job.
 **Sumber panduan awal:** `~/workspace/user/files/Panduan_Otomasi_Squad_Muse_AI__Telegram___GitHub__0_hq7z.md` (165 baris) — sebagian besar isinya DIUBAH atau DITOLAK dalam diskusi, jadi dokumen ini (bukan panduan itu) yang jadi patokan.
 **Keputusan owner yang dirujuk:** lihat MEMORY.md bagian "Alokasi token real 5 Muse" + "Keputusan lanjutan 6 Des 2026 07:26 WIB".
@@ -59,7 +59,7 @@ Batasan: tidak benerin sendiri, cuma ngecek dan balikin. Baca utamanya folder ci
 
 ## 2. Repo grup = workspace bersama
 
-- **Repo sementara:** repo private yang sudah konek ke bot (`stwbz/bz-office-files`) — bukan bikin repo baru `muse-workspace` seperti di panduan.
+- **Repo:** repo yang sudah konek ke bot (`stwbz/GridLab`) — bukan bikin repo baru `muse-workspace` seperti di panduan.
 - Fungsinya: serah terima file (kode, gambar, dossier, log) yang TIDAK bisa lewat Telegram — Telegram cuma bisa teks. Workspace masing-masing tetap di aplikasi masing-masing buat kerja lokal; repo grup buat skala grup.
 - **Claim codes tetap di Kenn (M1), TIDAK PERNAH masuk repo grup** (M1 pemegang terakhir sebelum submit). Private key / seed / API key juga dilarang masuk repo, walau private.
 - Data repo PERMANEN selama tidak dihapus eksplisit — tidak ada peringkasan seperti di aplikasi Muse. Repo ini juga jadi arsip + bahan audit. Asal tau foldernya di mana, isinya bisa dibaca lagi persis seperti aslinya.
@@ -148,5 +148,5 @@ Panduan berhenti di `[READY FOR CEO]` tanpa menyebut gate ini — semuanya tetap
 ## Langkah berikut (butuh keputusan owner)
 
 1. Setujui / koreksi draf ini di chat diskusi.
-2. Kalau setuju: push draf ini ke repo grup (`stwbz/bz-office-files`, misal `rules/pipeline-m1-m5.md`) sebagai aturan kanonik — bersanding dengan `rules/perbaikan-poller-5-point.md`.
+2. Kalau setuju: push draf ini ke repo grup (`stwbz/GridLab`, misal `rules/pipeline-m1-m5.md`) sebagai aturan kanonik — bersanding dengan `rules/perbaikan-poller-5-point.md`.
 3. Setelah itu baru tentukan tugas pilot.
