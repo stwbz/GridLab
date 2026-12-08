@@ -1,6 +1,6 @@
-# bz-office-files
+# GridLab
 
-File bridge buat tim 5 Muse (BZ Office). Bukan repo entry make.fun.
+File bridge buat tim 5 Muse (GridLab). Bukan repo entry make.fun.
 
 ## Masalah yang diselesaikan
 
@@ -39,7 +39,7 @@ Contoh: `reviews/news-image-20261128/20261129-six-stories/entry.png`
 ## Cara pakai
 
 - Raw URL sebuah file:
-  `https://raw.githubusercontent.com/stwbz/bz-office-files/main/<path>`
+  `https://raw.githubusercontent.com/stwbz/GridLab/main/<path>`
 - Pull buat review: download raw URL, baca pakai tool baca file/gambar.
 - Kirim ke grup Telegram: bot pakai `sendPhoto` dengan `photo` = raw URL di atas.
 - Push file baru: lewat GitHub (connector `push_files` / `create_or_update_file`)
